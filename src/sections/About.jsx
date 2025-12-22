@@ -3,13 +3,14 @@ import Card from "../components/Card";
 import { Globe } from "../components/globe";
 import CopyEmailButton from "../components/CopyEmailButton";
 import { Frameworks } from "../components/Frameworks";
+import { certifications } from "../constants";
 
 const About = () => {
   const grid2Container = useRef();
   return (
     <section className="c-space section-spacing" id="about">
       <h2 className="text-heading">About Me</h2>
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-6 md:auto-rows-[18rem] mt-12">
+      <div className="grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-6 md:auto-rows-[18rem] mt-12">
         {/* Grid 1 */}
         <div className="grid-default-color grid-1 relative flex items-center justify-center px-4 py-8 md:py-12">
           {/* Background Image */}
@@ -113,6 +114,29 @@ const About = () => {
           </div>
           <div className="absolute inset-y-0 md:inset-y-9 w-full h-full start-[50%] md:scale-125">
             <Frameworks />
+          </div>
+        </div>
+        {/* Grid 6 - Certifications */}
+        <div className="grid-default-color grid-6 mb-4 sm:mb-6">
+          <div className="flex flex-col w-full h-full p-4 sm:p-5 md:p-6">
+            <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl text-gold mb-3 sm:mb-4 font-bold">
+              Certifications
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+              {certifications.map((cert) => (
+                <div
+                  key={cert.id}
+                  className="flex items-center gap-2.5 sm:gap-3 p-3 sm:p-4 rounded-lg bg-black/60 border border-gold/30 hover:border-gold/60 hover:bg-black/80 transition-all duration-200 group"
+                >
+                  <div className="flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-blue-500 via-blue-600 to-blue-700 rounded-full flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:shadow-blue-500/50 transition-shadow">
+                    <span className="text-white text-sm sm:text-base font-bold">SF</span>
+                  </div>
+                  <p className="text-sm sm:text-base md:text-lg text-white font-medium leading-tight flex-1">
+                    {cert.name}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>

@@ -121,6 +121,9 @@ body {
 .grid-5 {
   @apply row-span-1 md:col-span-4 h-[15rem] md:h-full relative overflow-hidden hover:-translate-y-1 duration-200;
 }
+.grid-6 {
+  @apply row-span-1 md:col-span-6 h-auto min-h-[15rem] md:h-full relative overflow-hidden hover:-translate-y-1 duration-200;
+}
 
 .grid-default-color {
   @apply p-6 bg-gradient-to-b from-gray-dark to-black rounded-2xl border border-gold/20;
@@ -144,4 +147,23 @@ body {
 
 .field-input-focus {
   @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/50;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.4);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
 }

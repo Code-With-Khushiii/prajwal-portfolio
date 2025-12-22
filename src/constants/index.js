@@ -3,7 +3,7 @@ export const myProjects = [
     id: 1,
     title: "Kanbas",
     discription: "Built a scalable single-page learning platform with real-time collaboration, automated grading, and distributed caching, supporting 1,000+ concurrent users with 99.9% uptime. Implemented React + Redux modules, optimized backend APIs, and integrated MongoDB + Memcached pipelines, improving data retrieval speed and user interaction responsiveness by 35%.",
-    href: "#",
+    href: "https://github.com/prajwalpr11/kanbas-react-web-app",
     image: "",
     tags: [
       { id: 1, name: "React" },
@@ -13,6 +13,20 @@ export const myProjects = [
       { id: 5, name: "Node.js" },
     ],
   },
+  {
+    id: 2,
+    title: "AI-Powered Lead Scoring + WhatsApp Outreach",
+    discription: "A lead scoring system using a Python scoring API integrated into Salesforce—prioritizes leads and triggers smart outreach workflows. Built scoring service, integrated via callouts, displayed rankings in Salesforce UI, and automated follow-ups. Result: Faster lead prioritization and a clear demo of AI + Salesforce automation working together.",
+    href: "https://github.com/prajwalpr11/lead_score/",
+    image: "",
+    tags: [
+      { id: 1, name: "Python" },
+      { id: 2, name: "Flask" },
+      { id: 3, name: "Salesforce Apex" },
+      { id: 4, name: "LWC" },
+      { id: 5, name: "Automation" },
+    ],
+  },
 ];
 
 export const mySocials = [
@@ -20,6 +34,33 @@ export const mySocials = [
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/prajwalprprasad/",
     icon: "/assets/socials/linkedIn.svg",
+  },
+];
+
+export const certifications = [
+  {
+    id: 1,
+    name: "Platform Developer I",
+  },
+  {
+    id: 2,
+    name: "Salesforce Administrator",
+  },
+  {
+    id: 3,
+    name: "Platform App Builder",
+  },
+  {
+    id: 4,
+    name: "Sales Cloud Consultant",
+  },
+  {
+    id: 5,
+    name: "AI Associate",
+  },
+  {
+    id: 6,
+    name: "AI Specialist",
   },
 ];
 

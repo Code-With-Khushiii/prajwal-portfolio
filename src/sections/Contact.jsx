@@ -85,9 +85,14 @@ const Contact = () => {
               </div>
               <div>
                 <p className="text-sm text-gray">Email</p>
-                <p className="text-white font-medium break-words text-sm md:text-base">
+                <a
+                  href="mailto:prajwal.prasad.dev@gmail.com"
+                  target="_self"
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-gold transition-colors duration-200 font-medium break-words text-sm md:text-base cursor-pointer underline decoration-gold/50 hover:decoration-gold relative z-10 inline-block"
+                >
                   prajwal.prasad.dev@gmail.com
-                </p>
+                </a>
               </div>
             </div>
 

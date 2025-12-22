@@ -2,21 +2,21 @@ import { OrbitingCircles } from "./OrbitingCircles";
 
 export function Frameworks() {
   const skills = [
-    "salesforce",
-    "javascript",
-    "typescript",
-    "react",
-    "nodejs",
-    "python",
-    "java",
     "github",
     "git",
+    "aws",
+    "microsoft",
+    "google",
     "mongodb",
     "mysql",
-    "aws",
-    "azure",
-    "postman",
-    "jenkins",
+    "postgresql",
+    "sql",
+    "apachespark",
+    "kafka-icon",
+    "airflow",
+    "snowflake",
+    "elasticsearch",
+    "rabbitmq",
   ];
   return (
     <div className="relative flex h-[15rem] w-full flex-col items-center justify-center">
@@ -35,5 +35,12 @@ export function Frameworks() {
 }
 
 const Icon = ({ src }) => (
-  <img src={src} className="duration-200 rounded-sm hover:scale-110" />
+  <img 
+    src={src} 
+    alt="tech stack icon"
+    className="duration-200 rounded-sm hover:scale-110"
+    onError={(e) => {
+      e.target.style.display = 'none';
+    }}
+  />
 );
